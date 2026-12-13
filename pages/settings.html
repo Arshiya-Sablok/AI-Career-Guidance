@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Settings | FuturePath</title>
+
+    <link
+        rel="stylesheet"
+        href="../css/style.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="../css/settings.css"
+    >
+
+</head>
+
+<body>
+
+<div class="settings-page">
+
+    <header class="settings-header">
+
+        <a href="dashboard.html" class="settings-logo">
+            <span>✦</span>
+            FuturePath
+        </a>
+
+        <a href="dashboard.html" class="back-button">
+            ← Dashboard
+        </a>
+
+    </header>
+
+
+    <main class="settings-container">
+
+        <div class="settings-title">
+
+            <span class="section-label">
+                ACCOUNT
+            </span>
+
+            <h1>
+                Settings
+            </h1>
+
+            <p>
+                Manage your account and FuturePath preferences.
+            </p>
+
+        </div>
+
+
+        <section class="settings-card">
+
+            <div class="settings-card-header">
+
+                <div>
+
+                    <h2>
+                        Profile
+                    </h2>
+
+                    <p>
+                        Your account information
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="settings-profile">
+
+                <div
+                    class="settings-avatar"
+                    id="settingsAvatar"
+                >
+                    B
+                </div>
+
+                <div>
+
+                    <h3 id="settingsName">
+                        Student
+                    </h3>
+
+                    <p id="settingsEmail">
+                        student@example.com
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="settings-info-grid">
+
+                <div>
+
+                    <span>
+                        College
+                    </span>
+
+                    <strong id="settingsCollege">
+                        —
+                    </strong>
+
+                </div>
+
+
+                <div>
+
+                    <span>
+                        Course
+                    </span>
+
+                    <strong id="settingsCourse">
+                        —
+                    </strong>
+
+                </div>
+
+
+                <div>
+
+                    <span>
+                        Year
+                    </span>
+
+                    <strong id="settingsYear">
+                        —
+                    </strong>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section class="settings-card">
+
+            <div class="settings-card-header">
+
+                <div>
+
+                    <h2>
+                        Appearance
+                    </h2>
+
+                    <p>
+                        Customize how FuturePath looks.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="setting-row">
+
+                <div>
+
+                    <strong>
+                        Dark Mode
+                    </strong>
+
+                    <p>
+                        Switch between light and dark appearance.
+                    </p>
+
+                </div>
+
+
+                <label class="switch">
+
+                    <input
+                        type="checkbox"
+                        id="themeToggle"
+                    >
+
+                    <span class="slider"></span>
+
+                </label>
+
+            </div>
+
+        </section>
+
+
+        <section class="settings-card">
+
+            <div class="settings-card-header">
+
+                <div>
+
+                    <h2>
+                        Data & Privacy
+                    </h2>
+
+                    <p>
+                        Manage your FuturePath data.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="setting-row">
+
+                <div>
+
+                    <strong>
+                        Export My Data
+                    </strong>
+
+                    <p>
+                        Download your profile, scores and career data.
+                    </p>
+
+                </div>
+
+
+                <button
+                    class="settings-button"
+                    id="exportSettingsData"
+                >
+                    Export Data
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <section class="settings-card danger-card">
+
+            <div class="settings-card-header">
+
+                <div>
+
+                    <h2>
+                        Account
+                    </h2>
+
+                    <p>
+                        Manage your current session.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <button
+                class="logout-settings-button"
+                id="settingsLogout"
+            >
+                Logout
+            </button>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<script src="../js/settings.js"></script>
+
+</body>
+
+</html>

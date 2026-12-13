@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile | FuturePath</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/dashboard.css">
+    <link rel="stylesheet" href="../css/profile.css">
+</head>
+
+<body>
+<div class="dashboard-layout">
+
+    <aside class="sidebar">
+        <!-- Sidebar content unchanged -->
+    </aside>
+
+    <main class="dashboard-main">
+
+        <header class="dashboard-header">
+            <div>
+                <p class="header-label">ACCOUNT</p>
+                <h1>My Profile</h1>
+            </div>
+            <a href="dashboard.html" class="back-button">← Dashboard</a>
+        </header>
+
+        <section class="profile-content">
+
+            <div class="profile-hero">
+                <div class="large-profile-avatar" id="largeAvatar">B</div>
+                <div>
+                    <h2 id="profileFullName">Student</h2>
+                    <p id="profileEmail">student@email.com</p>
+                    <span class="student-badge">Student</span>
+                </div>
+            </div>
+
+            <div class="profile-grid">
+
+                <div class="profile-card">
+                    <span class="card-label">PERSONAL INFORMATION</span>
+                    <h3>Basic Details</h3>
+                    <div class="profile-info">
+                        <div>
+                            <span>Full Name</span>
+                            <strong id="infoName">—</strong>
+                        </div>
+                        <div>
+                            <span>Email</span>
+                            <strong id="infoEmail">—</strong>
+                        </div>
+                        <div>
+                            <span>College</span>
+                            <strong id="infoCollege">—</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="profile-card">
+                    <span class="card-label">EDUCATION</span>
+                    <h3>Academic Details</h3>
+                    <div class="profile-info">
+                        <div>
+                            <span>Course</span>
+                            <!-- Added dropdown here -->
+                            <select id="course">
+                                <option value="">Select Course</option>
+                                <option value="CSE">Computer Science Engineering</option>
+                                <option value="AIML">Artificial Intelligence & Machine Learning</option>
+                                <option value="ECE">Electronics & Communication Engineering</option>
+                                <option value="EEE">Electrical & Electronics Engineering</option>
+                                <option value="MECHANICAL">Mechanical Engineering</option>
+                                <option value="CIVIL">Civil Engineering</option>
+                                <option value="IT">Information Technology</option>
+                                <option value="DS">Data Science</option>
+                            </select>
+                        </div>
+                        <div>
+                            <span>Year</span>
+                            <strong id="infoYear">—</strong>
+                        </div>
+                        <div>
+                            <span>Semester</span>
+                            <strong id="infoSemester">—</strong>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="profile-actions">
+                <a href="settings.html" class="profile-action-button">⚙️ Account Settings</a>
+                <button id="profileLogout" class="profile-action-button logout">🚪 Logout</button>
+            </div>
+
+        </section>
+    </main>
+</div>
+
+<script src="../js/profile.js"></script>
+</body>
+</html>

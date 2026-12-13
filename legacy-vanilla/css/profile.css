@@ -1,0 +1,222 @@
+.profile-content {
+    padding: 35px;
+}
+
+
+.back-button {
+    padding: 9px 15px;
+
+    border: 1px solid #ddcdbd;
+
+    border-radius: 8px;
+
+    background: #ffffff;
+
+    color: #4a2c20;
+
+    font-size: 11px;
+
+    font-weight: 700;
+}
+
+
+.profile-hero {
+    padding: 30px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 20px;
+
+    background: #4a2c20;
+
+    border-radius: 16px;
+
+    color: #f5eadb;
+}
+
+
+.large-profile-avatar {
+    width: 75px;
+
+    height: 75px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #f5eadb;
+
+    color: #4a2c20;
+
+    font-size: 28px;
+
+    font-weight: 700;
+}
+
+
+.profile-hero h2 {
+    margin-bottom: 3px;
+
+    color: #f5eadb;
+
+    font-family: Georgia, serif;
+
+    font-size: 25px;
+}
+
+
+.profile-hero p {
+    margin-bottom: 8px;
+
+    color: #d8c5b2;
+
+    font-size: 11px;
+}
+
+
+.student-badge {
+    padding: 4px 9px;
+
+    border-radius: 20px;
+
+    background: #76513e;
+
+    color: #f5eadb;
+
+    font-size: 9px;
+
+    font-weight: 700;
+}
+
+
+.profile-grid {
+    margin-top: 18px;
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 18px;
+}
+
+
+.profile-card {
+    padding: 25px;
+
+    background: #fffaf3;
+
+    border: 1px solid #ddcdbd;
+
+    border-radius: 14px;
+}
+
+
+.profile-card h3 {
+    margin-bottom: 25px;
+
+    color: #4a2c20;
+
+    font-family: Georgia, serif;
+
+    font-size: 20px;
+}
+
+
+.profile-info {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 15px;
+}
+
+
+.profile-info div {
+    padding-bottom: 12px;
+
+    border-bottom: 1px solid #eee2d5;
+}
+
+
+.profile-info div:last-child {
+    border-bottom: none;
+}
+
+
+.profile-info span {
+    display: block;
+
+    margin-bottom: 4px;
+
+    color: #8a7467;
+
+    font-size: 9px;
+}
+
+
+.profile-info strong {
+    color: #33251f;
+
+    font-size: 12px;
+}
+
+
+.profile-actions {
+    margin-top: 18px;
+
+    display: flex;
+
+    gap: 12px;
+}
+
+
+.profile-action-button {
+    padding: 11px 17px;
+
+    border: 1px solid #4a2c20;
+
+    border-radius: 8px;
+
+    background: transparent;
+
+    color: #4a2c20;
+
+    font-size: 11px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+}
+
+
+.profile-action-button:hover {
+    background: #4a2c20;
+
+    color: #f5eadb;
+}
+
+
+.profile-action-button.logout {
+    border-color: #8a3f32;
+
+    color: #8a3f32;
+}
+
+
+@media (max-width: 700px) {
+
+    .profile-content {
+        padding: 20px;
+    }
+
+    .profile-grid {
+        grid-template-columns: 1fr;
+    }
+
+}

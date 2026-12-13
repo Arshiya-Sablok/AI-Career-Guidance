@@ -1,0 +1,350 @@
+.auth-page {
+    min-height: 100vh;
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    background: #f5eadb;
+}
+
+
+.auth-left {
+    padding: 50px 9%;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: space-between;
+
+    background: #4a2c20;
+
+    color: #f5eadb;
+}
+
+
+.auth-message {
+    max-width: 520px;
+
+    margin-bottom: 80px;
+}
+
+
+.auth-message h1 {
+    margin: 15px 0 20px;
+
+    font-family: Georgia, serif;
+
+    color: #f5eadb;
+
+    font-size: 55px;
+
+    line-height: 1.08;
+}
+
+
+.auth-message p {
+    color: #d8c5b2;
+
+    font-size: 14px;
+
+    max-width: 450px;
+}
+
+
+.auth-right {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 40px;
+}
+
+
+.auth-card {
+    width: 100%;
+
+    max-width: 450px;
+
+    padding: 40px;
+
+    background: #fffaf3;
+
+    border: 1px solid #ddcdbd;
+
+    border-radius: 20px;
+
+    box-shadow: 0 12px 35px rgba(74, 44, 32, 0.08);
+}
+
+
+.auth-card h2 {
+    margin-bottom: 7px;
+
+    color: #4a2c20;
+
+    font-family: Georgia, serif;
+
+    font-size: 34px;
+}
+
+
+.auth-subtitle {
+    margin-bottom: 28px;
+
+    color: #76685f;
+
+    font-size: 13px;
+}
+
+
+.form-group {
+    margin-bottom: 17px;
+}
+
+
+.form-group label {
+    display: block;
+
+    margin-bottom: 6px;
+
+    color: #33251f;
+
+    font-size: 12px;
+
+    font-weight: 700;
+}
+
+
+.form-group input,
+.form-group select {
+    width: 100%;
+
+    height: 45px;
+
+    padding: 0 13px;
+
+    border: 1px solid #ddcdbd;
+
+    border-radius: 8px;
+
+    outline: none;
+
+    background: #ffffff;
+
+    color: #33251f;
+
+    font-size: 13px;
+}
+
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #4a2c20;
+
+    box-shadow: 0 0 0 3px rgba(74, 44, 32, 0.08);
+}
+
+
+.form-row {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 12px;
+}
+
+
+.form-options {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    margin: 5px 0 20px;
+
+    color: #76685f;
+
+    font-size: 11px;
+}
+
+
+.form-options a {
+    color: #4a2c20;
+
+    font-weight: 700;
+}
+
+
+.auth-button {
+    width: 100%;
+
+    height: 47px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    background: #4a2c20;
+
+    color: #f5eadb;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+
+.auth-button:hover {
+    background: #321d15;
+}
+
+
+.divider {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    margin: 22px 0;
+
+    color: #76685f;
+
+    font-size: 10px;
+}
+
+
+.divider::before,
+.divider::after {
+    content: "";
+
+    flex: 1;
+
+    height: 1px;
+
+    background: #ddcdbd;
+}
+
+
+.google-button {
+    width: 100%;
+
+    height: 45px;
+
+    border: 1px solid #ddcdbd;
+
+    border-radius: 8px;
+
+    background: #ffffff;
+
+    color: #33251f;
+
+    cursor: pointer;
+
+    font-size: 12px;
+
+    font-weight: 600;
+}
+
+
+.google-button strong {
+    margin-right: 8px;
+
+    color: #4a2c20;
+
+    font-size: 16px;
+}
+
+
+.auth-footer {
+    margin-top: 22px;
+
+    text-align: center;
+
+    color: #76685f;
+
+    font-size: 11px;
+}
+
+
+.auth-footer a {
+    color: #4a2c20;
+
+    font-weight: 700;
+}
+
+
+.terms {
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    margin-bottom: 20px;
+
+    color: #76685f;
+
+    font-size: 10px;
+}
+
+
+.terms input {
+    accent-color: #4a2c20;
+}
+
+
+.mobile-logo {
+    display: none;
+
+    margin-bottom: 20px;
+
+    color: #4a2c20;
+
+    font-size: 20px;
+
+    font-weight: 700;
+}
+
+
+@media (max-width: 800px) {
+
+    .auth-page {
+        grid-template-columns: 1fr;
+    }
+
+    .auth-left {
+        display: none;
+    }
+
+    .auth-right {
+        padding: 25px;
+    }
+
+    .mobile-logo {
+        display: block;
+    }
+
+}
+
+
+@media (max-width: 500px) {
+
+    .auth-card {
+        padding: 28px 20px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+
+}

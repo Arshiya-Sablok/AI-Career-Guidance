@@ -1,0 +1,168 @@
+.mock-page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 10px;
+}
+
+.mock-banner {
+  background: linear-gradient(120deg, #4c1d95, #7c3aed);
+  color: white;
+  padding: 30px;
+  border-radius: 15px;
+  margin-bottom: 25px;
+}
+
+.mock-banner h1 {
+  margin-bottom: 10px;
+  color: #ffffff;
+}
+
+.mock-banner p {
+  font-size: 14px;
+  color: #ede9fe;
+}
+
+.mock-card {
+  background: var(--bg-card);
+  padding: 28px;
+  border-radius: 15px;
+  border: 1px solid var(--border-light);
+  box-shadow: var(--shadow-sm);
+}
+
+.mock-card h2 {
+  margin-bottom: 8px;
+  color: var(--text-heading);
+}
+
+.mock-card > p {
+  color: var(--text-secondary);
+  margin-bottom: 25px;
+}
+
+.mock-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.mock-field {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 22px;
+}
+
+.mock-field label {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.mock-field select {
+  padding: 13px;
+  border: 1px solid var(--border-light);
+  background: var(--bg-input);
+  color: var(--text-primary);
+  border-radius: 8px;
+  width: 100%;
+}
+
+.mock-button {
+  width: 100%;
+  padding: 14px;
+  background: var(--bg-accent);
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.mock-button:hover {
+  background: var(--bg-accent-hover);
+}
+
+.interview-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 14px;
+  margin-bottom: 22px;
+}
+
+.interview-summary-item {
+  background: var(--bg-primary);
+  border: 1px solid var(--border-light);
+  border-radius: 10px;
+  padding: 14px 16px;
+}
+
+.interview-summary-item small {
+  display: block;
+  color: var(--text-muted);
+  font-size: 0.75rem;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.interview-summary-item strong {
+  color: var(--text-heading);
+  font-size: 0.98rem;
+}
+
+.interview-actions {
+  display: flex;
+  gap: 15px;
+  margin-top: 24px;
+  flex-wrap: wrap;
+}
+
+.start-rehearsal-btn,
+.back-setup-btn {
+  padding: 13px 24px;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.start-rehearsal-btn {
+  background: var(--bg-accent);
+  color: #ffffff;
+  border: none;
+  box-shadow: var(--shadow-sm);
+}
+
+.start-rehearsal-btn:hover {
+  background: var(--bg-accent-hover);
+  transform: translateY(-1px);
+}
+
+.back-setup-btn {
+  background: transparent;
+  color: var(--bg-accent);
+  border: 1px solid var(--bg-accent);
+}
+
+.back-setup-btn:hover {
+  background: var(--bg-accent-subtle);
+}
+
+@media (max-width: 650px) {
+  .mock-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .mock-card {
+    padding: 18px;
+  }
+
+  .interview-actions {
+    flex-direction: column;
+  }
+
+  .interview-actions button {
+    width: 100%;
+  }
+}
